@@ -1,0 +1,42 @@
+{
+  "businessName": "Lenjof Concepts",
+  "industry": "Manufacturing",
+  "tone": "professional",
+  "tagline": "Excellence in Manufacturing, Delivered with Precision",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "copy": "Welcome to Lenjof Concepts\n\nYour Trusted Manufacturing Partner in Cross River State\n\nAt Lenjof Concepts, we combine cutting-edge manufacturing technology with traditional Nigerian craftsmanship to deliver exceptional products that meet international standards. Based in Calabar, we serve businesses across Nigeria with reliable, quality-driven manufacturing solutions.",
+      "imagePrompt": "Modern Nigerian manufacturing facility exterior at golden hour, clean industrial building with Lenjof Concepts signage, well-maintained compound with tropical plants, professional workers in safety gear visible through large windows, Calabar cityscape in background, warm natural lighting, photorealistic, high-end corporate photography style",
+      "layout": "centered"
+    },
+    {
+      "id": "about",
+      "name": "About Us",
+      "copy": "Building Nigeria's Manufacturing Future\n\nLenjof Concepts is a premier manufacturing company headquartered in Calabar Municipality, Cross River State. We specialize in delivering high-quality manufactured products that meet the evolving needs of Nigerian businesses and consumers.\n\nOur state-of-the-art facility on Asim Ikang Street represents our commitment to excellence, equipped with modern machinery and operated by a team of skilled professionals dedicated to precision and quality. We understand the unique requirements of the Nigerian market and consistently deliver solutions that exceed expectations.\n\nWith a focus on innovation, sustainability, and customer satisfaction, Lenjof Concepts has established itself as a reliable partner for businesses seeking dependable manufacturing services. Our strategic location in Calabar enables us to serve clients across the South-South region and beyond, ensuring timely delivery and exceptional service.",
+      "imagePrompt": "Interior of modern manufacturing facility, Nigerian workers in professional uniforms operating advanced machinery, quality control section visible, organized production floor with safety standards, natural light from skylights, clean industrial aesthetic, diverse team collaborating, photorealistic documentary style",
+      "layout": "split"
+    },
+    {
+      "id": "services",
+      "name": "Our Services",
+      "copy": "Comprehensive Manufacturing Solutions\n\nCustom Manufacturing\nTailored production solutions designed to meet your specific requirements. From concept to completion, we work closely with clients to deliver products that match exact specifications and quality standards.\n\nQuality Control & Assurance\nRigorous testing and inspection processes ensure every product leaving our facility meets international quality benchmarks. Our commitment to excellence is reflected in every item we manufacture.\n\nProduct Development\nCollaborative design and prototyping services to bring your ideas to life. Our experienced team provides technical expertise and creative solutions throughout the development process.\n\nBulk Production\nScalable manufacturing capacity for large orders without compromising quality. We maintain consistent standards whether producing hundreds or thousands of units.\n\nLogistics & Distribution\nEfficient delivery systems ensuring your products reach their destination on time. We coordinate seamless transportation across Nigeria from our Calabar base.",
+      "imagePrompt": "Multi-panel collage showing different aspects of manufacturing: close-up of precision machinery in action, quality inspector examining products with magnifying equipment, design team reviewing blueprints, warehouse with organized inventory, delivery trucks being loaded, all in professional Nigerian business setting, vibrant and dynamic composition",
+      "layout": "grid"
+    },
+    {
+      "id": "contact",
+      "name": "Contact Us",
+      "copy": "Get in Touch with Lenjof Concepts\n\nReady to discuss your manufacturing needs? Our team is here to provide expert guidance and solutions tailored to your business requirements.\n\nVisit Our Facility:\n9 Asim Ikang Street\nCalabar Municipality\nCalabar, Cross River State\nNigeria\n\nCall Us:\n+234 902 162 6769\n\nBusiness Hours:\nMonday - Friday: 8:00 AM - 5:00 PM\nSaturday: 9:00 AM - 2:00 PM\nSunday: Closed\n\nWhether you need a quote, want to schedule a facility tour, or have questions about our manufacturing capabilities, we're ready to assist you. Contact us today and experience the Lenjof Concepts difference.",
+      "imagePrompt": "Professional Nigerian business contact scene, modern office reception area with Lenjof Concepts branding, friendly receptionist at desk, comfortable waiting area with tropical plants, large windows showing Calabar cityscape, business cards and brochures displayed, warm welcoming atmosphere, corporate photography style, natural lighting",
+      "layout": "centered"
+    }
+  ],
+  "contact": {
+    "phone": "+234 902 162 6769",
+    "email": "info@lenjofconcepts.com",
+    "address": "9 Asim Ikang Street, Calabar Municipality, Calabar, Cross River State",
+    "whatsapp": "https://wa.me/2349021626769"
+  }
+}
